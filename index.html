@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="start_screen">
+        <div class="top">
+            <p id="title">Quiz App</p>
+            <h1>Test Your Knowledge</h1>
+            <p id="rules">Pick a topic and answer 5 questions.
+            See how high you can score.
+            </p>
+        </div>
+        <div class="mid">
+            <div class="buttons">
+                <button class="html card" data-topic="html">HTML</button>
+                <button class="css card" data-topic="css">CSS</button> 
+                <button class="js card" data-topic="javascript">JavaScript</button>
+                <button class="gen card" data-topic="general">General</button>
+                
+            </div>
+        </div>
+        <div class="bottom">
+            <button class="start">Start Quiz</button>
+        </div>
+    </div>
+
+    <div class="quiz_screen hidden">
+        <p class="question">which method adds an element to the end of the array?</p>
+        <div class="options">
+            <button class="option"></button>
+            <button class="option"></button>
+            <button class="option"></button>
+            <button class="option"></button>
+        </div>
+        <button class="next">Next question</button>
+    </div>
+
+    <div class="result_screen hidden">
+        <h2 class="result_title">Result</h2>
+        <div class="result_content">
+            <div class="score">You Scored: <span class="score_value"></span> out of 5</div>
+            <div class="crct_wrong">
+                <div class="crct_box">Correct: <span class="crct_value"></span></div>
+                <div class="wrong_box">Wrong: <span class="wrong_value"></span></div>
+            </div>
+            <div class="outer_ring">
+                <div class="inner_ring"><div>Accuracy: <span class="accuracy"></span>%</div></div>
+            </div>
+        </div>
+            <button class="replay">Replay</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
